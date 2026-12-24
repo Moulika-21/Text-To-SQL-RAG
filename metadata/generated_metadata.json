@@ -1,0 +1,622 @@
+{
+    "COURSES": {
+        "columns": {
+            "course_id": {
+                "original_name": "course_id",
+                "data_type": "INTEGER",
+                "primary_key": true,
+                "foreign_keys": [],
+                "tokens": [
+                    "course",
+                    "id"
+                ],
+                "description": "Unique identifier assigned to each course record.",
+                "token_metadata": {
+                    "course": {
+                        "selected_meaning": "a connected series of events or actions or developments",
+                        "candidates": [
+                            {
+                                "word": "line",
+                                "similarity": 0.5594
+                            }
+                        ],
+                        "sense_score": 0.3322
+                    },
+                    "id": {
+                        "selected_meaning": null,
+                        "candidates": [],
+                        "sense_score": null
+                    }
+                },
+                "identifier_aliases": [
+                    "course identifier",
+                    "course number"
+                ]
+            },
+            "course_name": {
+                "original_name": "course_name",
+                "data_type": "TEXT",
+                "primary_key": false,
+                "foreign_keys": [],
+                "tokens": [
+                    "course",
+                    "name"
+                ],
+                "description": "Column storing the value represented by course_name in the COURSES table.",
+                "token_metadata": {
+                    "course": {
+                        "selected_meaning": "a connected series of events or actions or developments",
+                        "candidates": [
+                            {
+                                "word": "line",
+                                "similarity": 0.5594
+                            }
+                        ],
+                        "sense_score": 0.4131
+                    },
+                    "name": {
+                        "selected_meaning": "create and charge with a task or function",
+                        "candidates": [
+                            {
+                                "word": "nominate",
+                                "similarity": 0.6864
+                            },
+                            {
+                                "word": "constitute",
+                                "similarity": 0.6826
+                            },
+                            {
+                                "word": "appoint",
+                                "similarity": 0.5981
+                            }
+                        ],
+                        "sense_score": 0.1447
+                    }
+                },
+                "identifier_aliases": []
+            },
+            "credits": {
+                "original_name": "credits",
+                "data_type": "INTEGER",
+                "primary_key": false,
+                "foreign_keys": [],
+                "tokens": [
+                    "credits"
+                ],
+                "description": "Column storing the value represented by credits in the COURSES table.",
+                "token_metadata": {
+                    "credits": {
+                        "selected_meaning": "recognition by a college or university that a course of studies has been successfully completed; typically measured in semester hours",
+                        "candidates": [
+                            {
+                                "word": "credit",
+                                "similarity": 0.9619
+                            },
+                            {
+                                "word": "course credit",
+                                "similarity": 0.9468
+                            }
+                        ],
+                        "sense_score": 0.4947
+                    }
+                },
+                "identifier_aliases": []
+            },
+            "department_id": {
+                "original_name": "department_id",
+                "data_type": "INTEGER",
+                "primary_key": false,
+                "foreign_keys": [
+                    {
+                        "referenced_table": "DEPARTMENTS",
+                        "from_column": "department_id",
+                        "to_column": "department_id"
+                    }
+                ],
+                "tokens": [
+                    "department",
+                    "id"
+                ],
+                "description": "Reference to the department_id column in the DEPARTMENTS table.",
+                "token_metadata": {
+                    "department": {
+                        "selected_meaning": "a specialized division of a large organization",
+                        "candidates": [
+                            {
+                                "word": "section",
+                                "similarity": 0.7791
+                            }
+                        ],
+                        "sense_score": 0.3234
+                    },
+                    "id": {
+                        "selected_meaning": null,
+                        "candidates": [],
+                        "sense_score": null
+                    }
+                },
+                "identifier_aliases": []
+            }
+        }
+    },
+    "DEPARTMENTS": {
+        "columns": {
+            "department_id": {
+                "original_name": "department_id",
+                "data_type": "INTEGER",
+                "primary_key": true,
+                "foreign_keys": [],
+                "tokens": [
+                    "department",
+                    "id"
+                ],
+                "description": "Unique identifier assigned to each department record.",
+                "token_metadata": {
+                    "department": {
+                        "selected_meaning": "a specialized division of a large organization",
+                        "candidates": [
+                            {
+                                "word": "section",
+                                "similarity": 0.7791
+                            }
+                        ],
+                        "sense_score": 0.3711
+                    },
+                    "id": {
+                        "selected_meaning": null,
+                        "candidates": [],
+                        "sense_score": null
+                    }
+                },
+                "identifier_aliases": [
+                    "department identifier",
+                    "department number"
+                ]
+            },
+            "department_name": {
+                "original_name": "department_name",
+                "data_type": "TEXT",
+                "primary_key": false,
+                "foreign_keys": [],
+                "tokens": [
+                    "department",
+                    "name"
+                ],
+                "description": "Column storing the value represented by department_name in the DEPARTMENTS table.",
+                "token_metadata": {
+                    "department": {
+                        "selected_meaning": "a specialized division of a large organization",
+                        "candidates": [
+                            {
+                                "word": "section",
+                                "similarity": 0.7791
+                            }
+                        ],
+                        "sense_score": 0.4443
+                    },
+                    "name": {
+                        "selected_meaning": "determine or distinguish the nature of a problem or an illness through a diagnostic analysis",
+                        "candidates": [
+                            {
+                                "word": "diagnose",
+                                "similarity": 0.8658
+                            }
+                        ],
+                        "sense_score": 0.192
+                    }
+                },
+                "identifier_aliases": []
+            }
+        }
+    },
+    "ENROLLMENTS": {
+        "columns": {
+            "enrollment_id": {
+                "original_name": "enrollment_id",
+                "data_type": "INTEGER",
+                "primary_key": true,
+                "foreign_keys": [],
+                "tokens": [
+                    "enrollment",
+                    "id"
+                ],
+                "description": "Unique identifier assigned to each enrollment record.",
+                "token_metadata": {
+                    "enrollment": {
+                        "selected_meaning": "the body of people (such as students) who register or enroll at the same time",
+                        "candidates": [
+                            {
+                                "word": "registration",
+                                "similarity": 0.8844
+                            }
+                        ],
+                        "sense_score": 0.4804
+                    },
+                    "id": {
+                        "selected_meaning": null,
+                        "candidates": [],
+                        "sense_score": null
+                    }
+                },
+                "identifier_aliases": [
+                    "enrollment identifier",
+                    "enrollment number"
+                ]
+            },
+            "student_id": {
+                "original_name": "student_id",
+                "data_type": "INTEGER",
+                "primary_key": false,
+                "foreign_keys": [
+                    {
+                        "referenced_table": "STUDENTS",
+                        "from_column": "student_id",
+                        "to_column": "student_id"
+                    }
+                ],
+                "tokens": [
+                    "student",
+                    "id"
+                ],
+                "description": "Reference to the student_id column in the STUDENTS table.",
+                "token_metadata": {
+                    "student": {
+                        "selected_meaning": "a learner who is enrolled in an educational institution",
+                        "candidates": [
+                            {
+                                "word": "educatee",
+                                "similarity": 0.7524
+                            },
+                            {
+                                "word": "pupil",
+                                "similarity": 0.7477
+                            }
+                        ],
+                        "sense_score": 0.4406
+                    },
+                    "id": {
+                        "selected_meaning": null,
+                        "candidates": [],
+                        "sense_score": null
+                    }
+                },
+                "identifier_aliases": []
+            },
+            "course_id": {
+                "original_name": "course_id",
+                "data_type": "INTEGER",
+                "primary_key": false,
+                "foreign_keys": [
+                    {
+                        "referenced_table": "COURSES",
+                        "from_column": "course_id",
+                        "to_column": "course_id"
+                    }
+                ],
+                "tokens": [
+                    "course",
+                    "id"
+                ],
+                "description": "Reference to the course_id column in the COURSES table.",
+                "token_metadata": {
+                    "course": {
+                        "selected_meaning": "a body of students who are taught together",
+                        "candidates": [
+                            {
+                                "word": "class",
+                                "similarity": 0.809
+                            },
+                            {
+                                "word": "form",
+                                "similarity": 0.7196
+                            },
+                            {
+                                "word": "grade",
+                                "similarity": 0.7032
+                            }
+                        ],
+                        "sense_score": 0.3801
+                    },
+                    "id": {
+                        "selected_meaning": null,
+                        "candidates": [],
+                        "sense_score": null
+                    }
+                },
+                "identifier_aliases": []
+            },
+            "enrollment_date": {
+                "original_name": "enrollment_date",
+                "data_type": "TEXT",
+                "primary_key": false,
+                "foreign_keys": [],
+                "tokens": [
+                    "enrollment",
+                    "date"
+                ],
+                "description": "Column storing the value represented by enrollment_date in the ENROLLMENTS table.",
+                "token_metadata": {
+                    "enrollment": {
+                        "selected_meaning": "the body of people (such as students) who register or enroll at the same time",
+                        "candidates": [
+                            {
+                                "word": "registration",
+                                "similarity": 0.8844
+                            }
+                        ],
+                        "sense_score": 0.4965
+                    },
+                    "date": {
+                        "selected_meaning": "the particular day, month, or year (usually according to the Gregorian calendar) that an event occurred",
+                        "candidates": [],
+                        "sense_score": 0.2048
+                    }
+                },
+                "identifier_aliases": []
+            },
+            "grade": {
+                "original_name": "grade",
+                "data_type": "REAL",
+                "primary_key": false,
+                "foreign_keys": [],
+                "tokens": [
+                    "grade"
+                ],
+                "description": "Column storing the value represented by grade in the ENROLLMENTS table.",
+                "token_metadata": {
+                    "grade": {
+                        "selected_meaning": "a degree of ablaut",
+                        "candidates": [
+                            {
+                                "word": "gradation",
+                                "similarity": 0.6393
+                            }
+                        ],
+                        "sense_score": 0.3945
+                    }
+                },
+                "identifier_aliases": []
+            }
+        }
+    },
+    "INSTRUCTORS": {
+        "columns": {
+            "instructor_id": {
+                "original_name": "instructor_id",
+                "data_type": "INTEGER",
+                "primary_key": true,
+                "foreign_keys": [],
+                "tokens": [
+                    "instructor",
+                    "id"
+                ],
+                "description": "Unique identifier assigned to each instructor record.",
+                "token_metadata": {
+                    "instructor": {
+                        "selected_meaning": "a person whose occupation is teaching",
+                        "candidates": [
+                            {
+                                "word": "teacher",
+                                "similarity": 0.8416
+                            }
+                        ],
+                        "sense_score": 0.4323
+                    },
+                    "id": {
+                        "selected_meaning": null,
+                        "candidates": [],
+                        "sense_score": null
+                    }
+                },
+                "identifier_aliases": [
+                    "instructor identifier",
+                    "instructor number"
+                ]
+            },
+            "instructor_name": {
+                "original_name": "instructor_name",
+                "data_type": "TEXT",
+                "primary_key": false,
+                "foreign_keys": [],
+                "tokens": [
+                    "instructor",
+                    "name"
+                ],
+                "description": "Column storing the value represented by instructor_name in the INSTRUCTORS table.",
+                "token_metadata": {
+                    "instructor": {
+                        "selected_meaning": "a person whose occupation is teaching",
+                        "candidates": [
+                            {
+                                "word": "teacher",
+                                "similarity": 0.8416
+                            }
+                        ],
+                        "sense_score": 0.4951
+                    },
+                    "name": {
+                        "selected_meaning": "mention and identify by name",
+                        "candidates": [],
+                        "sense_score": 0.1799
+                    }
+                },
+                "identifier_aliases": []
+            },
+            "department_id": {
+                "original_name": "department_id",
+                "data_type": "INTEGER",
+                "primary_key": false,
+                "foreign_keys": [
+                    {
+                        "referenced_table": "DEPARTMENTS",
+                        "from_column": "department_id",
+                        "to_column": "department_id"
+                    }
+                ],
+                "tokens": [
+                    "department",
+                    "id"
+                ],
+                "description": "Reference to the department_id column in the DEPARTMENTS table.",
+                "token_metadata": {
+                    "department": {
+                        "selected_meaning": "a specialized division of a large organization",
+                        "candidates": [
+                            {
+                                "word": "section",
+                                "similarity": 0.7791
+                            }
+                        ],
+                        "sense_score": 0.2486
+                    },
+                    "id": {
+                        "selected_meaning": null,
+                        "candidates": [],
+                        "sense_score": null
+                    }
+                },
+                "identifier_aliases": []
+            }
+        }
+    },
+    "STUDENTS": {
+        "columns": {
+            "student_id": {
+                "original_name": "student_id",
+                "data_type": "INTEGER",
+                "primary_key": true,
+                "foreign_keys": [],
+                "tokens": [
+                    "student",
+                    "id"
+                ],
+                "description": "Unique identifier assigned to each student record.",
+                "token_metadata": {
+                    "student": {
+                        "selected_meaning": "a learner who is enrolled in an educational institution",
+                        "candidates": [
+                            {
+                                "word": "educatee",
+                                "similarity": 0.7524
+                            },
+                            {
+                                "word": "pupil",
+                                "similarity": 0.7477
+                            }
+                        ],
+                        "sense_score": 0.3736
+                    },
+                    "id": {
+                        "selected_meaning": null,
+                        "candidates": [],
+                        "sense_score": null
+                    }
+                },
+                "identifier_aliases": [
+                    "student identifier",
+                    "student number"
+                ]
+            },
+            "student_name": {
+                "original_name": "student_name",
+                "data_type": "TEXT",
+                "primary_key": false,
+                "foreign_keys": [],
+                "tokens": [
+                    "student",
+                    "name"
+                ],
+                "description": "Column storing the value represented by student_name in the STUDENTS table.",
+                "token_metadata": {
+                    "student": {
+                        "selected_meaning": "a learner who is enrolled in an educational institution",
+                        "candidates": [
+                            {
+                                "word": "educatee",
+                                "similarity": 0.7524
+                            },
+                            {
+                                "word": "pupil",
+                                "similarity": 0.7477
+                            }
+                        ],
+                        "sense_score": 0.398
+                    },
+                    "name": {
+                        "selected_meaning": "determine or distinguish the nature of a problem or an illness through a diagnostic analysis",
+                        "candidates": [
+                            {
+                                "word": "diagnose",
+                                "similarity": 0.8658
+                            }
+                        ],
+                        "sense_score": 0.178
+                    }
+                },
+                "identifier_aliases": []
+            },
+            "email": {
+                "original_name": "email",
+                "data_type": "TEXT",
+                "primary_key": false,
+                "foreign_keys": [],
+                "tokens": [
+                    "email"
+                ],
+                "description": "Column storing the value represented by email in the STUDENTS table.",
+                "token_metadata": {
+                    "email": {
+                        "selected_meaning": "(computer science) a system of world-wide electronic communication in which a computer user can compose a message at one terminal that can be regenerated at the recipient's terminal when the recipient logs in",
+                        "candidates": [
+                            {
+                                "word": "e-mail",
+                                "similarity": 0.9453
+                            },
+                            {
+                                "word": "electronic mail",
+                                "similarity": 0.903
+                            }
+                        ],
+                        "sense_score": 0.2305
+                    }
+                },
+                "identifier_aliases": []
+            },
+            "department_id": {
+                "original_name": "department_id",
+                "data_type": "INTEGER",
+                "primary_key": false,
+                "foreign_keys": [
+                    {
+                        "referenced_table": "DEPARTMENTS",
+                        "from_column": "department_id",
+                        "to_column": "department_id"
+                    }
+                ],
+                "tokens": [
+                    "department",
+                    "id"
+                ],
+                "description": "Reference to the department_id column in the DEPARTMENTS table.",
+                "token_metadata": {
+                    "department": {
+                        "selected_meaning": "a specialized division of a large organization",
+                        "candidates": [
+                            {
+                                "word": "section",
+                                "similarity": 0.7791
+                            }
+                        ],
+                        "sense_score": 0.2613
+                    },
+                    "id": {
+                        "selected_meaning": null,
+                        "candidates": [],
+                        "sense_score": null
+                    }
+                },
+                "identifier_aliases": []
+            }
+        }
+    }
+}

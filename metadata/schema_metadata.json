@@ -1,0 +1,182 @@
+{
+    "COURSES": {
+        "columns": [
+            {
+                "name": "course_id",
+                "type": "INTEGER",
+                "not_null": false,
+                "default_value": null,
+                "primary_key": true
+            },
+            {
+                "name": "course_name",
+                "type": "TEXT",
+                "not_null": true,
+                "default_value": null,
+                "primary_key": false
+            },
+            {
+                "name": "credits",
+                "type": "INTEGER",
+                "not_null": false,
+                "default_value": null,
+                "primary_key": false
+            },
+            {
+                "name": "department_id",
+                "type": "INTEGER",
+                "not_null": false,
+                "default_value": null,
+                "primary_key": false
+            }
+        ],
+        "foreign_keys": [
+            {
+                "referenced_table": "DEPARTMENTS",
+                "from_column": "department_id",
+                "to_column": "department_id"
+            }
+        ]
+    },
+    "DEPARTMENTS": {
+        "columns": [
+            {
+                "name": "department_id",
+                "type": "INTEGER",
+                "not_null": false,
+                "default_value": null,
+                "primary_key": true
+            },
+            {
+                "name": "department_name",
+                "type": "TEXT",
+                "not_null": true,
+                "default_value": null,
+                "primary_key": false
+            }
+        ],
+        "foreign_keys": []
+    },
+    "ENROLLMENTS": {
+        "columns": [
+            {
+                "name": "enrollment_id",
+                "type": "INTEGER",
+                "not_null": false,
+                "default_value": null,
+                "primary_key": true
+            },
+            {
+                "name": "student_id",
+                "type": "INTEGER",
+                "not_null": false,
+                "default_value": null,
+                "primary_key": false
+            },
+            {
+                "name": "course_id",
+                "type": "INTEGER",
+                "not_null": false,
+                "default_value": null,
+                "primary_key": false
+            },
+            {
+                "name": "enrollment_date",
+                "type": "TEXT",
+                "not_null": false,
+                "default_value": null,
+                "primary_key": false
+            },
+            {
+                "name": "grade",
+                "type": "REAL",
+                "not_null": false,
+                "default_value": null,
+                "primary_key": false
+            }
+        ],
+        "foreign_keys": [
+            {
+                "referenced_table": "COURSES",
+                "from_column": "course_id",
+                "to_column": "course_id"
+            },
+            {
+                "referenced_table": "STUDENTS",
+                "from_column": "student_id",
+                "to_column": "student_id"
+            }
+        ]
+    },
+    "INSTRUCTORS": {
+        "columns": [
+            {
+                "name": "instructor_id",
+                "type": "INTEGER",
+                "not_null": false,
+                "default_value": null,
+                "primary_key": true
+            },
+            {
+                "name": "instructor_name",
+                "type": "TEXT",
+                "not_null": true,
+                "default_value": null,
+                "primary_key": false
+            },
+            {
+                "name": "department_id",
+                "type": "INTEGER",
+                "not_null": false,
+                "default_value": null,
+                "primary_key": false
+            }
+        ],
+        "foreign_keys": [
+            {
+                "referenced_table": "DEPARTMENTS",
+                "from_column": "department_id",
+                "to_column": "department_id"
+            }
+        ]
+    },
+    "STUDENTS": {
+        "columns": [
+            {
+                "name": "student_id",
+                "type": "INTEGER",
+                "not_null": false,
+                "default_value": null,
+                "primary_key": true
+            },
+            {
+                "name": "student_name",
+                "type": "TEXT",
+                "not_null": true,
+                "default_value": null,
+                "primary_key": false
+            },
+            {
+                "name": "email",
+                "type": "TEXT",
+                "not_null": false,
+                "default_value": null,
+                "primary_key": false
+            },
+            {
+                "name": "department_id",
+                "type": "INTEGER",
+                "not_null": false,
+                "default_value": null,
+                "primary_key": false
+            }
+        ],
+        "foreign_keys": [
+            {
+                "referenced_table": "DEPARTMENTS",
+                "from_column": "department_id",
+                "to_column": "department_id"
+            }
+        ]
+    }
+}

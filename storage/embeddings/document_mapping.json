@@ -1,0 +1,163 @@
+[
+    {
+        "id": "COURSES_TABLE",
+        "type": "table",
+        "table": "COURSES",
+        "column": null,
+        "text": "Database table: COURSES. Contains the following columns: course_id, course_name, credits, department_id."
+    },
+    {
+        "id": "COURSES_course_id",
+        "type": "column",
+        "table": "COURSES",
+        "column": "course_id",
+        "text": "Database table: COURSES. Database column: course_id. Description: Unique identifier assigned to each course record. Data type: INTEGER. Primary key: True. Alternative terms: course identifier, course number, line. "
+    },
+    {
+        "id": "COURSES_course_name",
+        "type": "column",
+        "table": "COURSES",
+        "column": "course_name",
+        "text": "Database table: COURSES. Database column: course_name. Description: Column storing the value represented by course_name in the COURSES table. Data type: TEXT. Primary key: False. Alternative terms: appoint, constitute, line, nominate. "
+    },
+    {
+        "id": "COURSES_credits",
+        "type": "column",
+        "table": "COURSES",
+        "column": "credits",
+        "text": "Database table: COURSES. Database column: credits. Description: Column storing the value represented by credits in the COURSES table. Data type: INTEGER. Primary key: False. Alternative terms: course credit, credit. "
+    },
+    {
+        "id": "COURSES_department_id",
+        "type": "column",
+        "table": "COURSES",
+        "column": "department_id",
+        "text": "Database table: COURSES. Database column: department_id. Description: Reference to the department_id column in the DEPARTMENTS table. Data type: INTEGER. Primary key: False. Alternative terms: section. References table DEPARTMENTS through column department_id. "
+    },
+    {
+        "id": "DEPARTMENTS_TABLE",
+        "type": "table",
+        "table": "DEPARTMENTS",
+        "column": null,
+        "text": "Database table: DEPARTMENTS. Contains the following columns: department_id, department_name."
+    },
+    {
+        "id": "DEPARTMENTS_department_id",
+        "type": "column",
+        "table": "DEPARTMENTS",
+        "column": "department_id",
+        "text": "Database table: DEPARTMENTS. Database column: department_id. Description: Unique identifier assigned to each department record. Data type: INTEGER. Primary key: True. Alternative terms: department identifier, department number, section. "
+    },
+    {
+        "id": "DEPARTMENTS_department_name",
+        "type": "column",
+        "table": "DEPARTMENTS",
+        "column": "department_name",
+        "text": "Database table: DEPARTMENTS. Database column: department_name. Description: Column storing the value represented by department_name in the DEPARTMENTS table. Data type: TEXT. Primary key: False. Alternative terms: diagnose, section. "
+    },
+    {
+        "id": "ENROLLMENTS_TABLE",
+        "type": "table",
+        "table": "ENROLLMENTS",
+        "column": null,
+        "text": "Database table: ENROLLMENTS. Contains the following columns: enrollment_id, student_id, course_id, enrollment_date, grade."
+    },
+    {
+        "id": "ENROLLMENTS_enrollment_id",
+        "type": "column",
+        "table": "ENROLLMENTS",
+        "column": "enrollment_id",
+        "text": "Database table: ENROLLMENTS. Database column: enrollment_id. Description: Unique identifier assigned to each enrollment record. Data type: INTEGER. Primary key: True. Alternative terms: enrollment identifier, enrollment number, registration. "
+    },
+    {
+        "id": "ENROLLMENTS_student_id",
+        "type": "column",
+        "table": "ENROLLMENTS",
+        "column": "student_id",
+        "text": "Database table: ENROLLMENTS. Database column: student_id. Description: Reference to the student_id column in the STUDENTS table. Data type: INTEGER. Primary key: False. Alternative terms: educatee, pupil. References table STUDENTS through column student_id. "
+    },
+    {
+        "id": "ENROLLMENTS_course_id",
+        "type": "column",
+        "table": "ENROLLMENTS",
+        "column": "course_id",
+        "text": "Database table: ENROLLMENTS. Database column: course_id. Description: Reference to the course_id column in the COURSES table. Data type: INTEGER. Primary key: False. Alternative terms: class, form, grade. References table COURSES through column course_id. "
+    },
+    {
+        "id": "ENROLLMENTS_enrollment_date",
+        "type": "column",
+        "table": "ENROLLMENTS",
+        "column": "enrollment_date",
+        "text": "Database table: ENROLLMENTS. Database column: enrollment_date. Description: Column storing the value represented by enrollment_date in the ENROLLMENTS table. Data type: TEXT. Primary key: False. Alternative terms: registration. "
+    },
+    {
+        "id": "ENROLLMENTS_grade",
+        "type": "column",
+        "table": "ENROLLMENTS",
+        "column": "grade",
+        "text": "Database table: ENROLLMENTS. Database column: grade. Description: Column storing the value represented by grade in the ENROLLMENTS table. Data type: REAL. Primary key: False. Alternative terms: gradation. "
+    },
+    {
+        "id": "INSTRUCTORS_TABLE",
+        "type": "table",
+        "table": "INSTRUCTORS",
+        "column": null,
+        "text": "Database table: INSTRUCTORS. Contains the following columns: instructor_id, instructor_name, department_id."
+    },
+    {
+        "id": "INSTRUCTORS_instructor_id",
+        "type": "column",
+        "table": "INSTRUCTORS",
+        "column": "instructor_id",
+        "text": "Database table: INSTRUCTORS. Database column: instructor_id. Description: Unique identifier assigned to each instructor record. Data type: INTEGER. Primary key: True. Alternative terms: instructor identifier, instructor number, teacher. "
+    },
+    {
+        "id": "INSTRUCTORS_instructor_name",
+        "type": "column",
+        "table": "INSTRUCTORS",
+        "column": "instructor_name",
+        "text": "Database table: INSTRUCTORS. Database column: instructor_name. Description: Column storing the value represented by instructor_name in the INSTRUCTORS table. Data type: TEXT. Primary key: False. Alternative terms: teacher. "
+    },
+    {
+        "id": "INSTRUCTORS_department_id",
+        "type": "column",
+        "table": "INSTRUCTORS",
+        "column": "department_id",
+        "text": "Database table: INSTRUCTORS. Database column: department_id. Description: Reference to the department_id column in the DEPARTMENTS table. Data type: INTEGER. Primary key: False. Alternative terms: section. References table DEPARTMENTS through column department_id. "
+    },
+    {
+        "id": "STUDENTS_TABLE",
+        "type": "table",
+        "table": "STUDENTS",
+        "column": null,
+        "text": "Database table: STUDENTS. Contains the following columns: student_id, student_name, email, department_id."
+    },
+    {
+        "id": "STUDENTS_student_id",
+        "type": "column",
+        "table": "STUDENTS",
+        "column": "student_id",
+        "text": "Database table: STUDENTS. Database column: student_id. Description: Unique identifier assigned to each student record. Data type: INTEGER. Primary key: True. Alternative terms: educatee, pupil, student identifier, student number. "
+    },
+    {
+        "id": "STUDENTS_student_name",
+        "type": "column",
+        "table": "STUDENTS",
+        "column": "student_name",
+        "text": "Database table: STUDENTS. Database column: student_name. Description: Column storing the value represented by student_name in the STUDENTS table. Data type: TEXT. Primary key: False. Alternative terms: diagnose, educatee, pupil. "
+    },
+    {
+        "id": "STUDENTS_email",
+        "type": "column",
+        "table": "STUDENTS",
+        "column": "email",
+        "text": "Database table: STUDENTS. Database column: email. Description: Column storing the value represented by email in the STUDENTS table. Data type: TEXT. Primary key: False. Alternative terms: e-mail, electronic mail. "
+    },
+    {
+        "id": "STUDENTS_department_id",
+        "type": "column",
+        "table": "STUDENTS",
+        "column": "department_id",
+        "text": "Database table: STUDENTS. Database column: department_id. Description: Reference to the department_id column in the DEPARTMENTS table. Data type: INTEGER. Primary key: False. Alternative terms: section. References table DEPARTMENTS through column department_id. "
+    }
+]

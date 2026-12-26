@@ -196,19 +196,38 @@ if user_question:
                         "row_count": result["row_count"]
                     })
 
+                        
             except Exception as error:
 
-                error_message = (
-                    f"Sorry, something went wrong: {error}"
-                )
+                error_details = str(error)
 
-                st.error(error_message)
+                # Handle prohibited SQL operations
+                if "Only SELECT queries are allowed" in error_details:
 
+                    assistant_message = (
+                        "I can only answer questions that retrieve information "
+                        "from the database. Only SELECT queries are allowed. "
+                        "Operations such as DELETE, UPDATE, INSERT, and DROP "
+                        "are not supported."
+                    )
+
+                    st.warning(assistant_message)
+
+                else:
+
+                    assistant_message = (
+                        f"Sorry, something went wrong: {error_details}"
+                    )
+
+                    st.error(assistant_message)
+
+                # Save the assistant response in chat history
                 st.session_state.messages.append({
                     "role": "assistant",
-                    "content": error_message,
+                    "content": assistant_message,
                     "sql": None,
                     "columns": None,
                     "rows": None,
                     "row_count": 0
                 })
+
